@@ -674,6 +674,7 @@ const VR=[
  {id:'oSywMcTRZYA',t:'Vinheta Quadro "Tô com Vale"'}
 ];
 const mistura=(rv,ou)=>{const r=[...rv],o=[...ou],s=[];let p=0;while(r.length||o.length){const pad=p?['rror','orrr'][(p-1)%2]:'roro';p++;[...pad].forEach(k=>{const x=(k==='r'?(r.length?r:o):(o.length?o:r)).shift();if(x)s.push(x)})}return s};
+[vertOutros[1],vertOutros[3]]=[vertOutros[3],vertOutros[1]];
 const vert=mistura(VR.map(r=>({...yt(r.id),thumb:`https://i.ytimg.com/vi/${r.id}/oar2.jpg`,t:r.t,c:'Ricardo Vale'})),vertOutros);
 const modal=$('#modal'),painel=$('#projeto'),pop=$('#projeto .pop'),todos=[...horiz,...vert.map(v=>({...v,alto:true}))];let atual=0,aberto=null;
 const trava=()=>{document.body.style.overflow=modal.open||!painel.hidden?'hidden':''};
